@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/assets/style/style.css">
+    <link rel="stylesheet" href="assets/style/style.css">
     <title>Perfil</title>
 </head>
 
@@ -19,15 +19,20 @@
             </div>
 
             <div class="enlaces" id="menu">
-                <a href="#">Home</a>
+                <a href="index.html">Home</a>
                 <a href="#">Acerca de</a>
                 <a href="#">Contacto</a>
             </div>
         </nav>
     </header>
 
+    
+
     <div class="card"> 
         <div class="foto"></div>
+
+
+
 
         <h2 class="nombre">Jessica Randall</h2>
         <p class="direccion">London, United Kingdom</p>
@@ -62,8 +67,8 @@
         const btn = document.getElementById("hamburguesa"); //Busca el ícono hamburguesa en el HTML
         const menu = document.getElementById("menu");//Busca el menú que queremos abrir/cerrar
 
-        btn.onclick = () => { //Detecta cuando hacés click en el botón
-            menu.classList.toggle("activo");//Activa o desactiva la clase que muestra/oculta el menú
+        btn.onclick = () => { //Detecta cuando le hago  click en el botón
+            menu.classList.toggle("activo");//Activa o desactiva la clase que muestro/oculta el menú
         };
     </script>
 
